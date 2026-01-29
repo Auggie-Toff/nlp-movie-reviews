@@ -97,8 +97,8 @@ Topic 8: bad, really, one, character, movie, line, story, worth, simply, film
 
 ## 👤 Author
 - Your Name — Loo Han Wei
-- LinkedIn: <www.linkedin.com/in/han-wei-loo-b8a82521a>
-- GitHub/Portfolio: <your-link>
+- LinkedIn: www.linkedin.com/in/han-wei-loo-b8a82521a
+- GitHub/Portfolio: Auggie-Toff
 
 ---
 
